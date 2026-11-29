@@ -37,7 +37,7 @@ The tree lists only files that are not ignored by `.gitignore`. Update it whenev
 
 - .NET 10, Avalonia 12.1.2, Fluent theme in dark variant
 - `Markdown.Avalonia` renders markdown to native controls (no web view)
-- `Avalonia.Wayland` provides the native Wayland backend alongside X11, Windows and macOS
+- Linux uses the X11 backend (XWayland on Wayland sessions) with window class `SimpleMarkdown`, which matches `StartupWMClass` in the desktop entry so the shell shows the app name and icon. `Avalonia.Wayland` is not used because it sets no Wayland app id.
 - Inter font via `Avalonia.Fonts.Inter`
 
 ## Behavior

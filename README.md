@@ -98,7 +98,7 @@ Other runtime identifiers include `win-x64`, `osx-arm64` and `osx-x64`.
 
 ## Platforms
 
-The app targets Windows, macOS and Linux (X11 and Wayland). It is developed and tested on Linux with Wayland. Release packages are built for Linux x86_64.
+The app targets Windows, macOS and Linux (X11, and Wayland through XWayland). It is developed and tested on Linux with Wayland. Release packages are built for Linux x86_64.
 
 ## License
 

@@ -7,7 +7,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>SimpleMarkdown</AssemblyName>
     <RootNamespace>SimpleMarkdown</RootNamespace>
-    <Version>2</Version>
+    <Version>3</Version>
     <ApplicationIcon>app.ico</ApplicationIcon>
     <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
   </PropertyGroup>
@@ -22,7 +22,6 @@
     <PackageReference Include="Avalonia.Desktop" Version="12.1.2" />
     <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.2" />
     <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.2" />
-    <PackageReference Include="Avalonia.Wayland" Version="12.1.2" />
     <PackageReference Include="Markdown.Avalonia" Version="12.0.2" />
   </ItemGroup>
 
